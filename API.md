@@ -1,0 +1,1 @@
+This page will define the valid request types and the corresponding fields
